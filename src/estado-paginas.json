@@ -800,63 +800,63 @@
   "pub": "2026-10-14"
  },
  "/comparativas/mejores-programas-asesorias-energeticas": {
-  "hash": "cffac9065c49804e",
-  "upd": "2026-10-15",
+  "hash": "f7bad75d4fc0127e",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/como-elegir-programa": {
-  "hash": "0e65687e0eaa0d34",
-  "upd": "2026-10-15",
+  "hash": "34f464004e9570c9",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/saas-o-a-medida": {
-  "hash": "66d22861a347710d",
-  "upd": "2026-10-15",
+  "hash": "938795ce7fc6fe36",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/nube-o-servidor-propio": {
-  "hash": "7bb1805d622b5f90",
-  "upd": "2026-11-12T19:40:24+01:00",
+  "hash": "a0350092db2a0c69",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/comparador-o-programa-completo": {
-  "hash": "e931e1c99001b23b",
-  "upd": "2026-10-15",
+  "hash": "f25ec390c5cd40e8",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/excel-o-programa": {
-  "hash": "4cfab759e897065c",
-  "upd": "2026-11-12T19:40:24+01:00",
+  "hash": "d3d4c80a91d04570",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/crm-generico-o-especifico": {
-  "hash": "7f18918b0471fe18",
-  "upd": "2026-10-15",
+  "hash": "e2e032baeedc0607",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/cambiar-de-programa": {
-  "hash": "b8906631fcbefca7",
-  "upd": "2026-10-15",
+  "hash": "546543f11e19e88f",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/crm-o-erp": {
-  "hash": "c5fc9a8d8dd8cdc9",
-  "upd": "2026-10-15",
+  "hash": "11ef6612b2f5718b",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/programa-o-hojas-compartidas": {
-  "hash": "6798c1206a53787e",
-  "upd": "2026-10-15",
+  "hash": "f9957f604a1741d7",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/crm-gratis-asesoria-energetica": {
-  "hash": "d33c4677e085b32c",
-  "upd": "2026-10-15",
+  "hash": "7d45014976e35a08",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/programa-o-correduria": {
-  "hash": "703561db6037c677",
-  "upd": "2026-10-15",
+  "hash": "619c605a337210db",
+  "upd": "2026-12-17T14:29:18+01:00",
   "pub": "2026-10-14"
  },
  "/zonas/andalucia": {
@@ -1080,8 +1080,8 @@
   "pub": "2026-10-14"
  },
  "/comparativas": {
-  "hash": "82c58482a68d3be3",
-  "upd": "2026-10-15",
+  "hash": "37b7aa5aadbb086b",
+  "upd": "2026-12-17T14:28:33+01:00",
   "pub": "2026-10-14"
  },
  "/zonas": {
@@ -1233,5 +1233,10 @@
   "hash": "33fe475b0bfb17c4",
   "upd": "2026-10-15",
   "pub": "2026-10-14"
+ },
+ "/comparativas/alternativa-a-garatu-energy": {
+  "hash": "a14f484b63b9890b",
+  "upd": "2026-12-17T14:28:33+01:00",
+  "pub": "2026-12-17T14:28:33+01:00"
  }
 }
