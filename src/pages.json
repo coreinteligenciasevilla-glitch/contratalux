@@ -1859,13 +1859,13 @@
 },
 {
 "u": "/modulos/crm-leads",
-"k": "CRM para asesoría energética",
-"h1": "CRM para asesoría energética",
-"l": "CRM para asesoría energética",
+"k": "CRM energía",
+"h1": "CRM de energía para asesorías y agentes energéticos",
+"l": "CRM de energía para asesorías",
 "p": "/modulos",
 "t": "modulo",
 "kick": "Función",
-"q": "¿Para qué sirve el módulo de cRM para asesoría energética?",
+"q": "¿Qué es un CRM de energía?",
 "f": [
 {
 "t": "Pipeline tipo Kanban: nuevo, contactado, interesado, propuesta enviada, ganado y perdido"
@@ -1881,14 +1881,23 @@
 },
 {
 "t": "Conversión de lead a cliente y a contrato, con notas y ranking de leads"
+},
+{
+"t": "Tabla de contratos con vista Kanban y calendario, filtros por CUPS, estado, compañía y comercial"
+},
+{
+"t": "Comisión bruta, neta para la empresa y repartida en cada ficha de contrato"
+},
+{
+"t": "Días restantes de retrocomisión en la tabla y en la ficha de cada contrato"
 }
 ],
-"ti": "CRM para asesoría energética | ContrataLux",
-"md": "ContrataLux es un CRM para asesoría energética que lleva cada oportunidad por un embudo: nuevo, contactado, interesado, propuesta enviada, ganado o…",
+"ti": "CRM de energía para asesorías y agentes | ContrataLux",
+"md": "CRM de energía para asesorías y agentes: contratos de luz y gas con CUPS, renovaciones, comisiones y liquidaciones. Desde 90 €/mes + IVA. 7 días gratis.",
 "sk": [],
 "qs": [],
 "o": "Sin búsquedas en el autocompletado: solo la keyword principal",
-"s": "ContrataLux es un CRM para asesoría energética que lleva cada oportunidad por un embudo: nuevo, contactado, interesado, propuesta enviada, ganado o perdido. Cada lead tiene dueño, origen y días en fase, y se convierte en cliente y en contrato sin volver a teclear sus datos.",
+"s": "ContrataLux es un CRM de energía para asesorías, agentes y redes comerciales que venden luz y gas. Reúne en un solo programa los leads, los clientes, los contratos con su CUPS, los avisos de vencimiento, las comisiones y las liquidaciones. Desde 90 € al mes + IVA, con 7 días de prueba gratis.",
 "img": "/assets/lead-ficha.webp",
 "b": [
 {
@@ -1900,29 +1909,276 @@
 ],
 "fq": [
 {
+"q": "¿Qué diferencia hay entre un CRM normal y un CRM de energía?",
+"a": "El CRM de energía trae ya lo propio del sector: CUPS, tarifas de acceso, comercializadoras, comisiones, retrocomisiones y vencimientos. En un CRM normal hay que crearlo a medida o llevarlo en hojas aparte."
+},
+{
+"q": "¿Sirve para una comercializadora eléctrica?",
+"a": "Sirve para su canal de venta: agentes, colaboradores, contratos y comisiones. No sustituye al ERP que factura la energía ni opera en el mercado."
+},
+{
 "q": "¿Qué pasa cuando un lead se gana?",
 "a": "Se convierte en cliente y en contrato desde la propia ficha, conservando su origen y su comercial."
+},
+{
+"q": "¿Puedo pasar mis clientes y contratos desde Excel?",
+"a": "Sí. PIX, el asistente de IA (desde 90 € al mes + IVA), ayuda a pasar tus clientes y contratos desde Excel u otro programa."
 }
 ],
 "mods": [],
 "ni": false,
 "intro": [
 {
-"t": "ContrataLux es un CRM para asesoría energética que lleva cada oportunidad por un embudo: nuevo, contactado, interesado, propuesta enviada, ganado o perdido. Cada lead tiene dueño, origen y días en fase, y se convierte en cliente y en contrato sin volver a teclear sus datos."
+"t": "ContrataLux es un CRM de energía para asesorías, agentes y redes comerciales que venden luz y gas. Reúne en un solo programa los leads, los clientes, los contratos con su CUPS, los avisos de vencimiento, las comisiones y las liquidaciones. Desde 90 € al mes + IVA, con 7 días de prueba gratis."
 }
 ],
-"sec": [],
-"close": "",
-"lk": [],
+"sec": [
+{
+"h": "¿Qué es un CRM de energía?",
+"p": [
+{
+"t": "Un CRM de energía es un programa para gestionar clientes y ventas adaptado al sector eléctrico y gasista. Además de contactos y oportunidades, guarda el CUPS, la comercializadora, la tarifa y las fechas de cada contrato, y calcula la comisión que deja cada venta."
+},
+{
+"t": "La diferencia está en lo que pasa después de vender. En energía el trabajo no acaba con la firma: hay que tramitar el alta, vigilar el plazo de retrocomisión, cobrar de la comercializadora, pagar al comercial y llamar al cliente antes de que venza su contrato."
+}
+],
+"li": [],
+"hasLi": false,
+"hasTb": false
+},
+{
+"h": "Del lead a la liquidación, en el mismo programa",
+"p": [],
+"li": [
+{
+"t": "Lead: entra por la web, un referido, una campaña o una llamada, con su comercial, su origen y sus días en fase."
+},
+{
+"t": "Estudio de ahorro: la calculadora compara las tarifas cargadas y enseña al cliente cuánto ahorra."
+},
+{
+"t": "Contrato: el lead ganado pasa a cliente y a contrato sin volver a teclear sus datos, con CUPS, comercializadora y tarifa 2.0TD, 3.0TD o 6.1TD."
+},
+{
+"t": "Seguimiento: trámites, incidencias, bajas y documentación pendiente en tabla, Kanban o calendario."
+},
+{
+"t": "Comisión: bruta, neta para la empresa y repartida, con los días de retrocomisión que quedan."
+},
+{
+"t": "Liquidación: lo facturado a cada comercializadora frente a lo cobrado, y lo que toca a cada comercial."
+},
+{
+"t": "Renovación: el indicador de contratos que vencen en 30 días y el listado de los ya vencidos."
+}
+],
+"hasLi": true,
+"hasTb": false
+},
+{
+"h": "CRM genérico o CRM de energía: en qué se diferencian",
+"p": [
+{
+"t": "Un CRM genérico sirve para seguir oportunidades. Lo propio de la energía hay que añadirlo con campos a medida, integraciones u hojas de cálculo aparte."
+}
+],
+"li": [],
+"hasLi": false,
+"hasTb": true,
+"cap": "Qué cubre un CRM genérico sin adaptar y qué cubre ContrataLux",
+"th": [
+{
+"t": "Necesidad"
+},
+{
+"t": "CRM genérico sin adaptar"
+},
+{
+"t": "ContrataLux"
+}
+],
+"tr": [
+{
+"c": [
+{
+"t": "Leads y embudo de ventas"
+},
+{
+"t": "Sí"
+},
+{
+"t": "Sí"
+}
+]
+},
+{
+"c": [
+{
+"t": "CUPS, tarifa de acceso y comercializadora"
+},
+{
+"t": "Con campos a medida"
+},
+{
+"t": "Incluido en la ficha del contrato"
+}
+]
+},
+{
+"c": [
+{
+"t": "Comparador y estudio de ahorro"
+},
+{
+"t": "Con otra herramienta"
+},
+{
+"t": "Incluido"
+}
+]
+},
+{
+"c": [
+{
+"t": "Comisiones por comercializadora y comercial"
+},
+{
+"t": "Con desarrollo u hoja de cálculo"
+},
+{
+"t": "Incluido"
+}
+]
+},
+{
+"c": [
+{
+"t": "Días de retrocomisión"
+},
+{
+"t": "Con desarrollo a medida"
+},
+{
+"t": "Incluido, contrato a contrato"
+}
+]
+},
+{
+"c": [
+{
+"t": "Vencimientos y renovaciones"
+},
+{
+"t": "Con tareas o automatizaciones"
+},
+{
+"t": "Listado, indicador a 30 días y calendario"
+}
+]
+},
+{
+"c": [
+{
+"t": "Luz, gas, fibra y alarmas en el mismo cliente"
+},
+{
+"t": "Con campos a medida"
+},
+{
+"t": "Incluido"
+}
+]
+}
+]
+},
+{
+"h": "¿Para quién es este CRM del sector energético?",
+"p": [],
+"li": [
+{
+"t": "Asesorías energéticas que quieren dejar el Excel y tener contratos y comisiones en un solo sitio."
+},
+{
+"t": "Asesores y agentes energéticos autónomos que llevan su propia cartera."
+},
+{
+"t": "Redes comerciales con gerencias, oficinas y colaboradores que cobran por venta."
+},
+{
+"t": "Canales de venta de comercializadoras que necesitan controlar a sus agentes y lo que cobra cada uno."
+}
+],
+"hasLi": true,
+"hasTb": false
+},
+{
+"h": "Lo que no hace",
+"p": [
+{
+"t": "ContrataLux no factura la energía al cliente final ni opera en el mercado: eso es trabajo del ERP de una comercializadora. Tampoco sube el contrato por ti: el alta se hace a mano en la plataforma de la comercializadora o con PIX, y solo para Naturgy hay un envío automático, que se contrata aparte."
+}
+],
+"li": [],
+"hasLi": false,
+"hasTb": false
+},
+{
+"h": "¿Cuánto cuesta?",
+"p": [
+{
+"t": "El plan Básico cuesta 90 € al mes + IVA para 1 o 2 usuarios, y el plan Equipo, 195 € al mes + IVA hasta 10 usuarios. Para más usuarios o para instalarlo en tu servidor con tu marca, el precio se consulta con un asesor."
+}
+],
+"li": [],
+"hasLi": false,
+"hasTb": false
+}
+],
+"close": "Pruébalo 7 días gratis con tus propios contratos o pide una demo y te enseñamos cómo un lead llega hasta la liquidación.",
+"lk": [
+{
+"u": "/modulos/gestion-contratos-luz-gas",
+"l": "Gestión de contratos de luz y gas"
+},
+{
+"u": "/modulos/comisiones-comerciales",
+"l": "Comisiones de comerciales"
+},
+{
+"u": "/modulos/liquidaciones-comercializadoras",
+"l": "Liquidaciones de comercializadoras"
+},
+{
+"u": "/modulos/avisos-renovaciones",
+"l": "Avisos de vencimiento y renovación"
+},
+{
+"u": "/comparativas/crm-generico-o-especifico",
+"l": "CRM genérico o específico para energía"
+},
+{
+"u": "/comparativas/crm-o-erp",
+"l": "CRM o ERP para asesoría energética"
+},
+{
+"u": "/comparativas/crm-gratis-asesoria-energetica",
+"l": "CRM gratis para asesoría energética"
+},
+{
+"u": "/precios",
+"l": "Precios de ContrataLux"
+}
+],
 "src": [],
-"upd": "2026-10-14",
+"upd": "2026-12-22",
 "zl": [],
 "vid": "",
 "vidPoster": "",
 "vidCap": "",
 "img2": "",
 "img2Cap": "",
-"imgCap": ""
+"imgCap": "Ficha de un lead en el CRM de energía de ContrataLux"
 },
 {
 "u": "/modulos/red-de-colaboradores",
@@ -2905,7 +3161,7 @@
 },
 {
 "u": "/modulos/crm-leads",
-"l": "CRM para asesoría energética"
+"l": "CRM para asesores energéticos"
 },
 {
 "u": "/zonas/andalucia/sevilla",
@@ -3072,6 +3328,10 @@
 {
 "u": "/zonas/andalucia/sevilla",
 "l": "Software para asesorías energéticas en Sevilla"
+},
+{
+"u": "/modulos/crm-leads",
+"l": "CRM para agentes energéticos"
 }
 ],
 "src": [],
@@ -3239,6 +3499,10 @@
 {
 "u": "/soluciones/franquicias-energia",
 "l": "software para franquicias de energía"
+},
+{
+"u": "/modulos/crm-leads",
+"l": "CRM para canales de comercializadoras"
 }
 ],
 "src": [],
@@ -22274,6 +22538,10 @@
 {
 "u": "/comparativas/crm-generico-o-especifico",
 "l": "CRM genérico o específico para energía"
+},
+{
+"u": "/modulos/crm-leads",
+"l": "CRM de energía de ContrataLux"
 }
 ],
 "src": [],
@@ -23313,7 +23581,7 @@
 "lk": [
 {
 "u": "/modulos/crm-leads",
-"l": "CRM para asesoría energética"
+"l": "CRM de energía para asesorías"
 },
 {
 "u": "/comparativas/crm-o-erp",
@@ -23613,6 +23881,10 @@
 {
 "u": "/comparativas/alternativa-a-garatu-energy",
 "l": "Garatu Energy o ContrataLux"
+},
+{
+"u": "/modulos/crm-leads",
+"l": "CRM de energía para asesorías y agentes"
 }
 ],
 "src": [],
@@ -23887,6 +24159,10 @@
 {
 "u": "/precios",
 "l": "precios de ContrataLux"
+},
+{
+"u": "/modulos/crm-leads",
+"l": "CRM de energía de ContrataLux"
 }
 ],
 "src": [
@@ -24171,7 +24447,7 @@
 },
 {
 "u": "/modulos/crm-leads",
-"l": "CRM para asesoría energética"
+"l": "CRM de energía desde 90 € al mes"
 }
 ],
 "src": [],

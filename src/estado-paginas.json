@@ -85,8 +85,8 @@
   "pub": "2026-10-14"
  },
  "/modulos/crm-leads": {
-  "hash": "28e61eac6136676a",
-  "upd": "2026-10-14",
+  "hash": "c48d28affe5a0146",
+  "upd": "2026-12-22T22:36:38+01:00",
   "pub": "2026-10-14"
  },
  "/modulos/red-de-colaboradores": {
@@ -140,18 +140,18 @@
   "pub": "2026-10-14"
  },
  "/soluciones/comerciales-autonomos-energia": {
-  "hash": "9aa2e01e4db05ac3",
-  "upd": "2026-11-12T21:06:56+01:00",
+  "hash": "9972178a28caad0d",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-10-14"
  },
  "/soluciones/agentes-energeticos": {
-  "hash": "b02098ac7e649cf6",
-  "upd": "2026-11-12T21:06:56+01:00",
+  "hash": "38cd36c11aa9ee6a",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-10-14"
  },
  "/soluciones/canales-comercializadoras": {
-  "hash": "52779d1d7d74e3ed",
-  "upd": "2026-10-15",
+  "hash": "33d55c8af0de7522",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-10-14"
  },
  "/soluciones/franquicias-energia": {
@@ -800,8 +800,8 @@
   "pub": "2026-10-14"
  },
  "/comparativas/mejores-programas-asesorias-energeticas": {
-  "hash": "f7bad75d4fc0127e",
-  "upd": "2026-12-17T14:29:18+01:00",
+  "hash": "3202ef36758f928f",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/como-elegir-programa": {
@@ -830,8 +830,8 @@
   "pub": "2026-10-14"
  },
  "/comparativas/crm-generico-o-especifico": {
-  "hash": "e2e032baeedc0607",
-  "upd": "2026-12-17T14:29:18+01:00",
+  "hash": "bf918477c4636b49",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/cambiar-de-programa": {
@@ -840,8 +840,8 @@
   "pub": "2026-10-14"
  },
  "/comparativas/crm-o-erp": {
-  "hash": "11ef6612b2f5718b",
-  "upd": "2026-12-17T14:29:18+01:00",
+  "hash": "4c387d5b4f258082",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/programa-o-hojas-compartidas": {
@@ -850,8 +850,8 @@
   "pub": "2026-10-14"
  },
  "/comparativas/crm-gratis-asesoria-energetica": {
-  "hash": "7d45014976e35a08",
-  "upd": "2026-12-17T14:29:18+01:00",
+  "hash": "ecd017c9aed3ebac",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-10-14"
  },
  "/comparativas/programa-o-correduria": {
@@ -1235,8 +1235,8 @@
   "pub": "2026-10-14"
  },
  "/comparativas/alternativa-a-garatu-energy": {
-  "hash": "a14f484b63b9890b",
-  "upd": "2026-12-17T14:28:33+01:00",
+  "hash": "974c1c30501f8c18",
+  "upd": "2026-12-22T22:32:49+01:00",
   "pub": "2026-12-17T14:28:33+01:00"
  }
 }
